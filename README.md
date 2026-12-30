@@ -30,9 +30,9 @@ Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/29 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/28 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.12.1` (2026-11-01)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-29
 - **Assets in release**: 6
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 18 · **Open PRs**: 1 · **Closed issues**: 35 · **Open issues**: 0 · **Commits**: 319
+- **Releases**: 29 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 35 · **Open issues**: 0 · **Commits**: 320
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-28 | 1 | 1 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-28 | 1 | 2 | 1 | 0 | 0 | 42 |
-| last180d | 2026-06-30 | 5 | 8 | 1 | 0 | 0 | 79 |
-| 360d | 2026-01-01 | 29 | 18 | 1 | 35 | 0 | 318 |
-| last720d | 2025-01-06 | 29 | 18 | 1 | 35 | 0 | 319 |
+| 30d | 2026-11-30 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-31 | 1 | 2 | 0 | 0 | 0 | 11 |
+| 90d | 2026-10-01 | 1 | 2 | 0 | 0 | 0 | 43 |
+| last180d | 2026-07-03 | 5 | 9 | 0 | 0 | 0 | 80 |
+| 360d | 2026-01-04 | 29 | 19 | 0 | 35 | 0 | 319 |
+| last720d | 2025-01-09 | 29 | 19 | 0 | 35 | 0 | 320 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for wintui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:10:53Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:57:07Z._

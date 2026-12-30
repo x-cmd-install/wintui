@@ -30,9 +30,9 @@ x install wintui
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/29 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/28 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
 
@@ -42,7 +42,7 @@ x install wintui
 ## 发布
 
 - **最新版本**: `v2.12.1` (2026-11-01)
-- **最近提交**: 2026-12-06
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 6 个
 
 ## 流行度
@@ -51,18 +51,18 @@ x install wintui
 
 ## 累计统计
 
-- **发布数**: 29 · **已合并 PR**: 18 · **开放 PR**: 1 · **已关闭 issue**: 35 · **开放 issue**: 0 · **提交数**: 319
+- **发布数**: 29 · **已合并 PR**: 19 · **开放 PR**: 0 · **已关闭 issue**: 35 · **开放 issue**: 0 · **提交数**: 320
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-28 | 1 | 1 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-28 | 1 | 2 | 1 | 0 | 0 | 42 |
-| last180d | 2026-06-30 | 5 | 8 | 1 | 0 | 0 | 79 |
-| 360d | 2026-01-01 | 29 | 18 | 1 | 35 | 0 | 318 |
-| last720d | 2025-01-06 | 29 | 18 | 1 | 35 | 0 | 319 |
+| 30d | 2026-11-30 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-31 | 1 | 2 | 0 | 0 | 0 | 11 |
+| 90d | 2026-10-01 | 1 | 2 | 0 | 0 | 0 | 43 |
+| last180d | 2026-07-03 | 5 | 9 | 0 | 0 | 0 | 80 |
+| 360d | 2026-01-04 | 29 | 19 | 0 | 35 | 0 | 319 |
+| last720d | 2025-01-09 | 29 | 19 | 0 | 35 | 0 | 320 |
 
 ## Release 资产
 
@@ -84,4 +84,4 @@ wintui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:10:53Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:57:08Z._
