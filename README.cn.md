@@ -14,25 +14,25 @@ x install wintui
 
 ## 代码洞察
 
-合计: **37,284** 行代码（覆盖前 5 种语言、共 **254** 个文件）。
+合计: **37,764** 行代码（覆盖前 5 种语言、共 **260** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 34,918 | 3,569 | 3,795 | 135 |
-| Yaml | 1,653 | 84 | 91 | 84 |
+| Go | 35,332 | 3,613 | 3,835 | 137 |
+| Yaml | 1,719 | 87 | 95 | 87 |
 | PowerShell | 652 | 177 | 106 | 2 |
 | Json | 61 | 0 | 0 | 1 |
-| Markdown | 0 | 2,574 | 767 | 32 |
+| Markdown | 0 | 2,652 | 788 | 33 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.7 / 10**
+总评分: **7.8 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/28 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/27 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -41,8 +41,8 @@ x install wintui
 
 ## 发布
 
-- **最新版本**: `v2.12.1` (2026-11-01)
-- **最近提交**: 2026-12-29
+- **最新版本**: `v2.12.2` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 6 个
 
 ## 流行度
@@ -51,29 +51,29 @@ x install wintui
 
 ## 累计统计
 
-- **发布数**: 29 · **已合并 PR**: 19 · **开放 PR**: 0 · **已关闭 issue**: 35 · **开放 issue**: 0 · **提交数**: 320
+- **发布数**: 30 · **已合并 PR**: 21 · **开放 PR**: 0 · **已关闭 issue**: 35 · **开放 issue**: 0 · **提交数**: 326
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-31 | 1 | 2 | 0 | 0 | 0 | 11 |
-| 90d | 2026-10-01 | 1 | 2 | 0 | 0 | 0 | 43 |
-| last180d | 2026-07-03 | 5 | 9 | 0 | 0 | 0 | 80 |
-| 360d | 2026-01-04 | 29 | 19 | 0 | 35 | 0 | 319 |
-| last720d | 2025-01-09 | 29 | 19 | 0 | 35 | 0 | 320 |
+| 30d | 2026-12-01 | 1 | 2 | 0 | 0 | 0 | 8 |
+| last60d | 2026-11-01 | 2 | 4 | 0 | 0 | 0 | 17 |
+| 90d | 2026-10-02 | 2 | 4 | 0 | 0 | 0 | 49 |
+| last180d | 2026-07-04 | 6 | 11 | 0 | 0 | 0 | 86 |
+| 360d | 2026-01-05 | 30 | 21 | 0 | 35 | 0 | 325 |
+| last720d | 2025-01-10 | 30 | 21 | 0 | 35 | 0 | 326 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/kts982/wintui/releases/download/v2.12.1/checksums.txt) | 392 B | `other` |
-| [wintui_2.12.1_windows_amd64.exe](https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_amd64.exe) | 7.9 MiB | `native/win/x64` |
-| [wintui_2.12.1_windows_amd64.zip](https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_amd64.zip) | 2.9 MiB | `native/win/x64` |
-| [wintui_2.12.1_windows_arm64.exe](https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_arm64.exe) | 7.3 MiB | `native/win/arm64` |
-| [wintui_2.12.1_windows_arm64.zip](https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_arm64.zip) | 2.6 MiB | `native/win/arm64` |
-| [wintui_provenance.intoto.jsonl](https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_provenance.intoto.jsonl) | 10.8 KiB | `other` |
+| [checksums.txt](https://github.com/kts982/wintui/releases/download/v2.12.2/checksums.txt) | 392 B | `other` |
+| [wintui_2.12.2_windows_amd64.exe](https://github.com/kts982/wintui/releases/download/v2.12.2/wintui_2.12.2_windows_amd64.exe) | 8.1 MiB | `native/win/x64` |
+| [wintui_2.12.2_windows_amd64.zip](https://github.com/kts982/wintui/releases/download/v2.12.2/wintui_2.12.2_windows_amd64.zip) | 2.9 MiB | `native/win/x64` |
+| [wintui_2.12.2_windows_arm64.exe](https://github.com/kts982/wintui/releases/download/v2.12.2/wintui_2.12.2_windows_arm64.exe) | 7.5 MiB | `native/win/arm64` |
+| [wintui_2.12.2_windows_arm64.zip](https://github.com/kts982/wintui/releases/download/v2.12.2/wintui_2.12.2_windows_arm64.zip) | 2.6 MiB | `native/win/arm64` |
+| [wintui_provenance.intoto.jsonl](https://github.com/kts982/wintui/releases/download/v2.12.2/wintui_provenance.intoto.jsonl) | 10.7 KiB | `other` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ wintui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:57:08Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:58:39Z._
