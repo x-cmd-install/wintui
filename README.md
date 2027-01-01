@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 2 | 0 | 0 | 0 | 8 |
-| last60d | 2026-11-01 | 2 | 4 | 0 | 0 | 0 | 17 |
-| 90d | 2026-10-02 | 2 | 4 | 0 | 0 | 0 | 49 |
-| last180d | 2026-07-04 | 6 | 11 | 0 | 0 | 0 | 86 |
-| 360d | 2026-01-05 | 30 | 21 | 0 | 35 | 0 | 325 |
-| last720d | 2025-01-10 | 30 | 21 | 0 | 35 | 0 | 326 |
+| 30d | 2026-12-02 | 1 | 2 | 0 | 0 | 0 | 8 |
+| last60d | 2026-11-02 | 1 | 4 | 0 | 0 | 0 | 17 |
+| 90d | 2026-10-03 | 2 | 4 | 0 | 0 | 0 | 49 |
+| last180d | 2026-07-05 | 6 | 11 | 0 | 0 | 0 | 86 |
+| 360d | 2026-01-06 | 30 | 21 | 0 | 35 | 0 | 325 |
+| last720d | 2025-01-11 | 30 | 21 | 0 | 35 | 0 | 326 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for wintui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:58:38Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:23:22Z._
